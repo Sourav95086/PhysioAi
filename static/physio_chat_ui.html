@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Chatbot</title>
+
+<style>
+
+/* ============ GLOBAL ============ */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  height:100vh;
+  background:#2b2c2f;
+  display:flex;
+  color:white;
+}
+
+
+/* ============ SIDEBAR ============ */
+
+.sidebar{
+  width:240px;
+  background:#202123;
+  display:flex;
+  flex-direction:column;
+  padding:10px;
+}
+
+.new-chat{
+  background:#10a37f;
+  border:none;
+  color:white;
+  padding:10px;
+  border-radius:6px;
+  cursor:pointer;
+  margin-bottom:10px;
+}
+
+.history{
+  flex:1;
+  overflow-y:auto;
+}
+
+.chat-item{
+  padding:8px;
+  border-radius:6px;
+  cursor:pointer;
+  margin-bottom:5px;
+  font-size:14px;
+}
+
+.chat-item:hover,
+.chat-item.active{
+  background:#2a2b32;
+}
+
+.clear-btn{
+  background:#dc2626;
+  border:none;
+  color:white;
+  padding:8px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+
+/* ============ CHAT AREA ============ */
+
+.chat-area{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+}
+
+.header{
+  padding:12px;
+  text-align:center;
+  background:#202123;
+  font-weight:bold;
+  position:relative;
+}
+
+
+/* Theme Button */
+
+#themeBtn{
+  position:absolute;
+  right:12px;
+  top:8px;
+  background:transparent;
+  border:none;
+  color:white;
+  font-size:20px;
+  cursor:pointer;
+}
+
+
+/* ============ MESSAGES ============ */
+
+.messages{
+  flex:1;
+  padding:15px;
+  overflow-y:auto;
+
+  display:flex;
+  flex-direction:column;
+}
+
+/* Common Message */
+
+.msg{
+  max-width:65%;
+  padding:10px 14px;
+  border-radius:12px;
+  margin-bottom:10px;
+  line-height:1.5;
+  word-wrap:break-word;
+  white-space:pre-wrap;
+}
+
+/* User */
+
+.user{
+  background:#343541;
+  color:white;
+
+  align-self:flex-end;
+  margin-left:auto;
+}
+
+/* Bot */
+
+.bot{
+  background:#343541;
+  color:white;
+
+  align-self:flex-start;
+  margin-right:auto;
+}
+
+
+/* ============ INPUT AREA ============ */
+
+.input-area{
+  display:flex;
+  padding:10px;
+  background:#202123;
+}
+
+.input-area input{
+  flex:1;
+  padding:10px;
+  border:none;
+  border-radius:6px;
+  outline:none;
+}
+
+.input-area button{
+  background:#10a37f;
+  border:none;
+  color:white;
+  padding:10px 14px;
+  margin-left:6px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+
+/* ============ LIGHT MODE ============ */
+
+body.light{
+  background:#f3f4f6;
+  color:black;
+}
+
+body.light .sidebar{
+  background:white;
+}
+
+body.light .header{
+  background:#e5e7eb;
+}
+
+body.light .bot{
+  background:#e5e7eb;
+  color:black;
+}
+
+body.light .user{
+  background:#4f46e5;
+}
+
+
+/* ========================= */
+
+</style>
+</head>
+
+<body>
+
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+  <button class="new-chat" onclick="newChat()">➕ New Chat</button>
+
+  <div class="history" id="history"></div>
+
+  <button class="clear-btn" onclick="clearAll()">🗑 Clear All</button>
+
+</div>
+
+
+<!-- CHAT AREA -->
+
+<div class="chat-area">
+
+  <div class="header">
+    🤖 AI Chatbot
+    <button id="themeBtn" onclick="toggleTheme()">🌙</button>
+  </div>
+
+  <div class="messages" id="messages"></div>
+
+  <div class="input-area">
+
+    <input id="input" placeholder="Type message..." />
+
+    <button onclick="send()">Send</button>
+
+  </div>
+
+</div>
+
+
+<script>
+
+/* ================= CONFIG ================= */
+
+const API_URL = "http://127.0.0.1:8001/chat";
+
+
+
+/* ================= DATA ================= */
+
+let chats = JSON.parse(localStorage.getItem("chats")) || [];
+let currentChat = null;
+
+const historyBox = document.getElementById("history");
+const messagesBox = document.getElementById("messages");
+const input = document.getElementById("input");
+
+
+/* ================= ENTER SEND ================= */
+
+input.addEventListener("keydown", e=>{
+  if(e.key==="Enter") send();
+});
+
+
+/* ================= NEW CHAT ================= */
+
+function newChat(){
+
+  const chat = {
+    id: Date.now(),
+    title: "New Chat",
+    messages: []
+  };
+
+  chats.unshift(chat);
+  currentChat = chat.id;
+
+  save();
+  renderHistory();
+  renderMessages();
+}
+
+
+/* ================= SEND ================= */
+
+async function send(){
+
+  const text = input.value.trim();
+
+  if(!text || !currentChat) return;
+
+  const chat = chats.find(c=>c.id===currentChat);
+
+
+  // User message
+
+  chat.messages.push({
+    role:"user",
+    text
+  });
+
+  input.value="";
+  renderMessages();
+
+
+  // Loading...
+
+  addTyping();
+
+
+  // AI Call
+
+  const reply = await getBotReply(text);
+
+
+  removeTyping();
+
+
+  // Bot message
+
+  chat.messages.push({
+    role:"bot",
+    text: reply
+  });
+
+
+  if(chat.title==="New Chat"){
+    chat.title = text.substring(0,20);
+  }
+
+  save();
+  renderHistory();
+  renderMessages();
+
+}
+
+
+/* ================= AI CALL ================= */
+
+async function getBotReply(msg){
+
+  try{
+
+    const res = await fetch(API_URL,{
+
+      method:"POST",
+
+      headers:{
+        "Content-Type":"application/json"
+      },
+
+      body: JSON.stringify({
+        message: msg
+      })
+
+    });
+
+    const data = await res.json();
+
+    return data.reply;
+
+  }
+  catch(err){
+
+    console.error(err);
+
+    return "⚠️ Error connecting to Physio AI API";
+
+  }
+
+}
+
+
+/* ================= TYPING ================= */
+
+function addTyping(){
+
+  const div = document.createElement("div");
+
+  div.className="msg bot";
+  div.id="typing";
+
+  div.innerText="Typing...";
+
+  messagesBox.appendChild(div);
+
+  messagesBox.scrollTop = messagesBox.scrollHeight;
+}
+
+function removeTyping(){
+
+  const t = document.getElementById("typing");
+
+  if(t) t.remove();
+}
+
+
+/* ================= HISTORY ================= */
+
+function renderHistory(){
+
+  historyBox.innerHTML="";
+
+  chats.forEach(chat=>{
+
+    const div = document.createElement("div");
+
+    div.className="chat-item";
+
+    if(chat.id===currentChat)
+      div.classList.add("active");
+
+    div.innerText = chat.title;
+
+    div.onclick = ()=>{
+
+      currentChat = chat.id;
+      renderHistory();
+      renderMessages();
+    };
+
+    historyBox.appendChild(div);
+
+  });
+
+}
+
+
+/* ================= MESSAGES ================= */
+
+function renderMessages(){
+
+  messagesBox.innerHTML="";
+
+  if(!currentChat) return;
+
+  const chat = chats.find(c=>c.id===currentChat);
+
+
+  chat.messages.forEach(m=>{
+
+    const div = document.createElement("div");
+
+    div.className = "msg " + m.role;
+
+    div.innerText = m.text;
+
+    messagesBox.appendChild(div);
+
+  });
+
+
+  messagesBox.scrollTop = messagesBox.scrollHeight;
+}
+
+
+/* ================= CLEAR ================= */
+
+function clearAll(){
+
+  if(confirm("Delete all chats?")){
+
+    chats=[];
+    currentChat=null;
+
+    save();
+    renderHistory();
+    renderMessages();
+  }
+}
+
+
+/* ================= SAVE ================= */
+
+function save(){
+
+  localStorage.setItem("chats",JSON.stringify(chats));
+}
+
+
+/* ================= THEME ================= */
+
+function toggleTheme(){
+
+  document.body.classList.toggle("light");
+
+  const btn = document.getElementById("themeBtn");
+
+  if(document.body.classList.contains("light")){
+    btn.innerText="☀️";
+  }
+  else{
+    btn.innerText="🌙";
+  }
+
+}
+
+
+/* ================= START ================= */
+
+if(chats.length){
+
+  currentChat = chats[0].id;
+
+}
+else{
+
+  newChat();
+
+}
+
+renderHistory();
+renderMessages();
+
+
+</script>
+
+</body>
+</html>

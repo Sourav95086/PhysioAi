@@ -1,0 +1,1001 @@
+age,type_of_surgery,no_of_days,type_of_exercise,minimum_angle,maximum_angle,safe_number_of_reps
+46,Meniscus Repair,67,Straight Leg Raise,43,112,10
+66,ACL Reconstruction,111,Straight Leg Raise,45,86,18
+73,ACL Reconstruction,51,Mini Squat,44,89,13
+36,ACL Reconstruction,175,Heel Slides,35,120,13
+56,Total Knee Replacement,157,Straight Leg Raise,40,125,19
+43,Patellar Surgery,78,Mini Squat,27,124,15
+58,ACL Reconstruction,163,Heel Slides,35,103,13
+28,Meniscus Repair,14,Mini Squat,37,89,9
+28,Patellar Surgery,50,Seated Knee Extension,43,111,15
+58,Patellar Surgery,59,Straight Leg Raise,39,124,8
+57,ACL Reconstruction,54,Heel Slides,37,96,14
+23,Patellar Surgery,122,Mini Squat,55,118,12
+65,ACL Reconstruction,134,Straight Leg Raise,49,120,12
+45,Total Knee Replacement,175,Straight Leg Raise,29,113,14
+55,Total Knee Replacement,143,Mini Squat,36,109,13
+68,Meniscus Repair,91,Mini Squat,37,126,17
+53,Meniscus Repair,47,Straight Leg Raise,47,107,8
+59,ACL Reconstruction,179,Heel Slides,52,102,17
+24,Meniscus Repair,83,Heel Slides,29,112,8
+58,Patellar Surgery,72,Mini Squat,33,108,12
+22,Total Knee Replacement,97,Straight Leg Raise,28,97,16
+72,Total Knee Replacement,140,Mini Squat,48,118,16
+22,Patellar Surgery,143,Seated Knee Extension,38,142,19
+20,Meniscus Repair,96,Seated Knee Extension,43,117,13
+72,ACL Reconstruction,94,Heel Slides,15,86,17
+50,Meniscus Repair,180,Seated Knee Extension,30,115,12
+61,Patellar Surgery,91,Heel Slides,45,97,14
+52,ACL Reconstruction,86,Heel Slides,21,91,15
+73,Patellar Surgery,169,Heel Slides,32,136,16
+18,Patellar Surgery,23,Seated Knee Extension,39,81,9
+73,Meniscus Repair,26,Straight Leg Raise,34,63,7
+44,Patellar Surgery,26,Straight Leg Raise,39,93,6
+40,Meniscus Repair,118,Mini Squat,47,96,20
+42,Total Knee Replacement,50,Straight Leg Raise,23,96,14
+36,Patellar Surgery,43,Heel Slides,24,124,15
+19,Meniscus Repair,100,Straight Leg Raise,37,104,20
+37,ACL Reconstruction,10,Seated Knee Extension,21,85,5
+66,Meniscus Repair,142,Straight Leg Raise,27,124,16
+51,Meniscus Repair,87,Heel Slides,39,130,10
+45,Total Knee Replacement,42,Straight Leg Raise,31,136,12
+50,Patellar Surgery,87,Seated Knee Extension,28,119,9
+44,ACL Reconstruction,71,Mini Squat,25,93,11
+54,Patellar Surgery,148,Mini Squat,37,133,14
+74,Total Knee Replacement,33,Mini Squat,42,87,14
+43,Meniscus Repair,165,Seated Knee Extension,53,134,12
+21,ACL Reconstruction,171,Seated Knee Extension,47,104,15
+33,Patellar Surgery,115,Heel Slides,22,133,20
+40,Meniscus Repair,65,Heel Slides,39,135,13
+19,Total Knee Replacement,175,Heel Slides,26,149,16
+37,Total Knee Replacement,30,Mini Squat,46,127,15
+37,ACL Reconstruction,135,Heel Slides,30,123,19
+46,Patellar Surgery,129,Mini Squat,44,107,15
+69,ACL Reconstruction,35,Straight Leg Raise,27,91,12
+26,ACL Reconstruction,19,Mini Squat,30,86,5
+69,Meniscus Repair,27,Heel Slides,26,89,8
+27,Total Knee Replacement,78,Straight Leg Raise,35,97,10
+71,Total Knee Replacement,171,Heel Slides,26,104,20
+19,ACL Reconstruction,73,Straight Leg Raise,45,107,9
+23,Meniscus Repair,63,Heel Slides,23,99,15
+53,Meniscus Repair,117,Heel Slides,40,122,20
+26,Total Knee Replacement,73,Mini Squat,38,92,10
+34,Meniscus Repair,143,Straight Leg Raise,36,135,16
+41,ACL Reconstruction,35,Seated Knee Extension,23,128,13
+49,ACL Reconstruction,148,Seated Knee Extension,35,113,17
+42,Total Knee Replacement,170,Straight Leg Raise,28,103,16
+60,Patellar Surgery,71,Straight Leg Raise,44,118,14
+53,Total Knee Replacement,173,Heel Slides,37,118,13
+59,Meniscus Repair,169,Straight Leg Raise,49,112,17
+65,ACL Reconstruction,113,Straight Leg Raise,39,96,13
+47,Meniscus Repair,159,Heel Slides,45,106,14
+52,Total Knee Replacement,148,Heel Slides,32,139,18
+46,ACL Reconstruction,124,Heel Slides,52,145,18
+26,ACL Reconstruction,103,Seated Knee Extension,32,140,14
+65,Patellar Surgery,133,Straight Leg Raise,22,119,20
+33,Total Knee Replacement,42,Seated Knee Extension,37,131,10
+37,Meniscus Repair,150,Heel Slides,39,114,14
+63,Patellar Surgery,94,Heel Slides,36,120,12
+21,ACL Reconstruction,80,Heel Slides,29,118,15
+61,ACL Reconstruction,72,Seated Knee Extension,25,107,13
+46,ACL Reconstruction,177,Seated Knee Extension,55,142,13
+23,Total Knee Replacement,39,Seated Knee Extension,49,121,13
+37,Total Knee Replacement,21,Heel Slides,15,93,5
+45,Meniscus Repair,180,Straight Leg Raise,52,138,16
+55,ACL Reconstruction,133,Mini Squat,55,117,12
+44,Total Knee Replacement,137,Straight Leg Raise,28,112,14
+64,Meniscus Repair,41,Seated Knee Extension,15,85,15
+68,Patellar Surgery,74,Heel Slides,44,89,9
+41,Total Knee Replacement,40,Seated Knee Extension,25,93,10
+37,Total Knee Replacement,40,Seated Knee Extension,40,130,13
+71,Meniscus Repair,107,Heel Slides,26,86,19
+25,Patellar Surgery,27,Heel Slides,24,111,9
+57,Meniscus Repair,62,Mini Squat,42,135,15
+60,ACL Reconstruction,98,Mini Squat,35,113,15
+73,Total Knee Replacement,140,Mini Squat,20,104,15
+33,ACL Reconstruction,14,Mini Squat,32,77,9
+46,Meniscus Repair,142,Seated Knee Extension,35,127,17
+18,Patellar Surgery,164,Heel Slides,29,110,12
+71,Total Knee Replacement,142,Heel Slides,27,120,20
+67,ACL Reconstruction,135,Straight Leg Raise,33,108,12
+53,Total Knee Replacement,29,Mini Squat,37,116,8
+53,Patellar Surgery,84,Seated Knee Extension,46,94,14
+57,Meniscus Repair,106,Seated Knee Extension,49,105,20
+25,Meniscus Repair,38,Mini Squat,44,112,10
+53,Patellar Surgery,132,Seated Knee Extension,30,131,12
+64,Total Knee Replacement,150,Heel Slides,38,94,13
+56,Patellar Surgery,70,Straight Leg Raise,38,130,9
+43,Total Knee Replacement,125,Heel Slides,28,129,16
+32,Patellar Surgery,165,Mini Squat,54,138,19
+61,Meniscus Repair,151,Straight Leg Raise,41,130,14
+33,Patellar Surgery,51,Mini Squat,44,101,12
+56,Total Knee Replacement,166,Heel Slides,46,135,13
+47,Patellar Surgery,98,Heel Slides,25,102,18
+69,Meniscus Repair,86,Seated Knee Extension,45,121,11
+49,Patellar Surgery,170,Heel Slides,51,109,17
+49,Patellar Surgery,88,Seated Knee Extension,25,133,12
+69,ACL Reconstruction,84,Seated Knee Extension,35,92,15
+26,Meniscus Repair,95,Seated Knee Extension,24,107,14
+20,ACL Reconstruction,75,Heel Slides,50,134,15
+23,Total Knee Replacement,83,Heel Slides,45,120,13
+68,Meniscus Repair,109,Mini Squat,38,123,15
+70,Meniscus Repair,19,Seated Knee Extension,17,89,10
+35,Meniscus Repair,109,Heel Slides,42,124,12
+33,Meniscus Repair,39,Mini Squat,50,135,11
+48,Patellar Surgery,111,Mini Squat,29,118,16
+64,ACL Reconstruction,89,Mini Squat,35,123,14
+19,Patellar Surgery,101,Heel Slides,26,108,13
+58,Patellar Surgery,127,Straight Leg Raise,55,144,12
+30,Total Knee Replacement,37,Straight Leg Raise,23,93,15
+37,Patellar Surgery,42,Seated Knee Extension,26,123,12
+41,Meniscus Repair,90,Mini Squat,35,106,17
+60,Patellar Surgery,125,Heel Slides,38,114,13
+29,Total Knee Replacement,167,Mini Squat,46,131,16
+63,Total Knee Replacement,53,Seated Knee Extension,32,94,15
+29,Meniscus Repair,56,Straight Leg Raise,50,113,15
+60,ACL Reconstruction,66,Straight Leg Raise,42,126,15
+46,ACL Reconstruction,14,Mini Squat,37,77,5
+45,Patellar Surgery,147,Seated Knee Extension,27,125,16
+35,Total Knee Replacement,130,Mini Squat,41,102,16
+35,Meniscus Repair,166,Seated Knee Extension,53,106,20
+33,Total Knee Replacement,171,Seated Knee Extension,38,111,16
+55,Total Knee Replacement,36,Mini Squat,46,136,13
+49,ACL Reconstruction,52,Straight Leg Raise,26,114,10
+44,Patellar Surgery,74,Seated Knee Extension,40,117,10
+32,Total Knee Replacement,32,Straight Leg Raise,39,118,9
+58,Patellar Surgery,45,Heel Slides,46,101,10
+21,ACL Reconstruction,43,Straight Leg Raise,21,114,12
+35,Meniscus Repair,33,Heel Slides,47,118,8
+42,Meniscus Repair,84,Seated Knee Extension,33,110,9
+30,Total Knee Replacement,13,Heel Slides,14,101,6
+38,Total Knee Replacement,24,Mini Squat,10,102,6
+44,Patellar Surgery,27,Seated Knee Extension,35,116,10
+44,Patellar Surgery,132,Heel Slides,42,107,12
+19,Patellar Surgery,34,Seated Knee Extension,25,126,10
+21,Meniscus Repair,166,Straight Leg Raise,42,128,13
+64,Patellar Surgery,124,Straight Leg Raise,34,118,19
+39,ACL Reconstruction,143,Straight Leg Raise,42,117,18
+74,Total Knee Replacement,108,Heel Slides,25,82,16
+68,Meniscus Repair,29,Straight Leg Raise,30,94,6
+49,Total Knee Replacement,36,Straight Leg Raise,40,94,13
+52,Total Knee Replacement,137,Seated Knee Extension,48,101,12
+33,Total Knee Replacement,99,Mini Squat,25,125,18
+34,Patellar Surgery,174,Heel Slides,50,118,18
+73,Patellar Surgery,70,Seated Knee Extension,28,118,15
+37,Meniscus Repair,118,Straight Leg Raise,45,102,20
+44,Meniscus Repair,100,Seated Knee Extension,32,120,15
+31,Meniscus Repair,143,Heel Slides,40,108,17
+35,Total Knee Replacement,135,Seated Knee Extension,29,104,20
+74,ACL Reconstruction,163,Heel Slides,25,93,13
+20,Patellar Surgery,55,Straight Leg Raise,38,116,10
+36,Patellar Surgery,25,Mini Squat,21,120,9
+69,Meniscus Repair,29,Mini Squat,14,82,6
+41,Patellar Surgery,126,Mini Squat,45,127,20
+57,Meniscus Repair,53,Straight Leg Raise,34,130,11
+62,ACL Reconstruction,100,Heel Slides,27,123,20
+59,Patellar Surgery,115,Seated Knee Extension,20,133,15
+26,Patellar Surgery,54,Seated Knee Extension,36,94,8
+23,Meniscus Repair,95,Seated Knee Extension,48,120,19
+47,ACL Reconstruction,16,Mini Squat,33,107,8
+21,ACL Reconstruction,103,Seated Knee Extension,45,90,20
+30,Meniscus Repair,122,Straight Leg Raise,38,113,19
+48,Meniscus Repair,57,Seated Knee Extension,39,124,13
+57,Total Knee Replacement,97,Straight Leg Raise,24,106,12
+57,Patellar Surgery,179,Seated Knee Extension,28,128,19
+20,Meniscus Repair,93,Seated Knee Extension,37,102,20
+49,Patellar Surgery,174,Straight Leg Raise,54,113,12
+30,Meniscus Repair,139,Mini Squat,38,145,13
+39,Meniscus Repair,110,Mini Squat,48,132,20
+66,Total Knee Replacement,16,Heel Slides,33,110,8
+61,Patellar Surgery,134,Heel Slides,40,111,13
+48,Total Knee Replacement,17,Seated Knee Extension,13,90,6
+48,Meniscus Repair,111,Heel Slides,38,137,18
+45,Total Knee Replacement,177,Seated Knee Extension,42,149,12
+26,Patellar Surgery,15,Straight Leg Raise,29,94,7
+43,Total Knee Replacement,117,Seated Knee Extension,26,117,18
+19,Patellar Surgery,70,Straight Leg Raise,44,109,15
+60,ACL Reconstruction,167,Mini Squat,25,131,16
+66,Meniscus Repair,68,Heel Slides,32,121,12
+67,Meniscus Repair,122,Mini Squat,30,119,15
+33,Patellar Surgery,146,Mini Squat,44,133,12
+61,Total Knee Replacement,179,Straight Leg Raise,29,140,18
+33,Meniscus Repair,26,Heel Slides,21,75,8
+37,Meniscus Repair,34,Mini Squat,22,110,9
+23,Patellar Surgery,168,Mini Squat,26,150,15
+65,ACL Reconstruction,149,Heel Slides,31,102,14
+49,ACL Reconstruction,22,Heel Slides,18,105,6
+64,Patellar Surgery,93,Seated Knee Extension,33,114,16
+55,Total Knee Replacement,53,Straight Leg Raise,28,116,13
+45,Total Knee Replacement,76,Straight Leg Raise,29,115,14
+63,Meniscus Repair,57,Seated Knee Extension,36,123,9
+26,Patellar Surgery,141,Straight Leg Raise,42,109,18
+64,Patellar Surgery,179,Seated Knee Extension,25,137,18
+54,Meniscus Repair,140,Seated Knee Extension,33,106,17
+60,Patellar Surgery,53,Seated Knee Extension,41,125,11
+58,ACL Reconstruction,107,Seated Knee Extension,23,135,19
+27,Total Knee Replacement,173,Heel Slides,55,111,12
+19,Total Knee Replacement,106,Mini Squat,37,91,13
+43,Meniscus Repair,62,Mini Squat,24,90,15
+23,Total Knee Replacement,10,Seated Knee Extension,31,78,7
+29,Meniscus Repair,173,Straight Leg Raise,55,139,20
+50,Meniscus Repair,71,Straight Leg Raise,40,116,11
+30,Total Knee Replacement,128,Heel Slides,39,143,13
+24,Total Knee Replacement,31,Heel Slides,44,133,11
+58,ACL Reconstruction,104,Heel Slides,24,111,18
+64,Meniscus Repair,139,Straight Leg Raise,29,100,14
+57,ACL Reconstruction,34,Mini Squat,23,134,15
+50,Total Knee Replacement,29,Mini Squat,39,108,8
+42,Total Knee Replacement,46,Heel Slides,39,137,15
+22,Meniscus Repair,32,Mini Squat,24,109,11
+26,ACL Reconstruction,149,Heel Slides,41,104,18
+49,Patellar Surgery,77,Heel Slides,49,138,10
+31,Total Knee Replacement,86,Straight Leg Raise,24,131,10
+24,Patellar Surgery,96,Seated Knee Extension,43,92,17
+36,ACL Reconstruction,172,Mini Squat,31,142,17
+31,Meniscus Repair,71,Heel Slides,31,127,15
+19,Meniscus Repair,99,Straight Leg Raise,30,98,14
+35,Meniscus Repair,161,Heel Slides,43,117,14
+61,ACL Reconstruction,113,Straight Leg Raise,39,122,16
+62,Total Knee Replacement,119,Mini Squat,36,116,16
+32,ACL Reconstruction,166,Seated Knee Extension,36,129,20
+65,Total Knee Replacement,30,Heel Slides,17,83,11
+33,Total Knee Replacement,146,Straight Leg Raise,44,134,18
+34,Meniscus Repair,76,Heel Slides,26,132,14
+55,Total Knee Replacement,39,Heel Slides,50,120,14
+66,Patellar Surgery,41,Heel Slides,39,87,15
+35,Total Knee Replacement,158,Mini Squat,51,144,17
+40,Patellar Surgery,79,Straight Leg Raise,42,116,11
+34,Total Knee Replacement,162,Straight Leg Raise,52,130,16
+57,Patellar Surgery,153,Seated Knee Extension,48,139,20
+53,Meniscus Repair,73,Heel Slides,49,133,15
+46,ACL Reconstruction,36,Seated Knee Extension,38,106,15
+37,Meniscus Repair,115,Straight Leg Raise,21,115,15
+32,ACL Reconstruction,127,Straight Leg Raise,34,135,14
+22,Total Knee Replacement,140,Heel Slides,34,137,20
+54,Patellar Surgery,171,Heel Slides,25,105,13
+27,Total Knee Replacement,174,Mini Squat,30,114,12
+44,Patellar Surgery,19,Mini Squat,14,118,10
+53,Meniscus Repair,91,Mini Squat,30,120,13
+38,Total Knee Replacement,21,Heel Slides,35,98,9
+68,Total Knee Replacement,117,Mini Squat,37,120,17
+72,Meniscus Repair,135,Straight Leg Raise,32,124,20
+35,Patellar Surgery,11,Straight Leg Raise,23,120,10
+21,Total Knee Replacement,34,Mini Squat,28,121,10
+69,ACL Reconstruction,26,Straight Leg Raise,27,81,5
+35,Patellar Surgery,39,Heel Slides,40,93,10
+72,Meniscus Repair,131,Mini Squat,39,99,19
+40,Patellar Surgery,41,Straight Leg Raise,48,135,10
+61,ACL Reconstruction,143,Seated Knee Extension,31,98,13
+23,Meniscus Repair,174,Straight Leg Raise,33,147,12
+18,Meniscus Repair,58,Straight Leg Raise,21,121,12
+66,ACL Reconstruction,138,Straight Leg Raise,21,99,16
+30,Total Knee Replacement,82,Heel Slides,40,114,15
+34,ACL Reconstruction,74,Seated Knee Extension,44,135,15
+35,Patellar Surgery,22,Seated Knee Extension,21,120,5
+35,Meniscus Repair,47,Straight Leg Raise,50,131,11
+72,Meniscus Repair,174,Mini Squat,36,139,17
+73,Meniscus Repair,103,Straight Leg Raise,30,126,13
+29,Patellar Surgery,16,Heel Slides,23,119,6
+65,Patellar Surgery,111,Straight Leg Raise,33,127,15
+70,Patellar Surgery,36,Heel Slides,18,113,8
+35,Patellar Surgery,179,Seated Knee Extension,30,142,12
+75,Patellar Surgery,32,Straight Leg Raise,44,124,9
+41,Meniscus Repair,177,Mini Squat,52,106,13
+31,Meniscus Repair,66,Seated Knee Extension,32,119,9
+44,Patellar Surgery,170,Straight Leg Raise,40,122,13
+55,Patellar Surgery,167,Straight Leg Raise,44,120,15
+41,Meniscus Repair,60,Straight Leg Raise,35,108,8
+52,ACL Reconstruction,176,Seated Knee Extension,48,109,19
+31,Total Knee Replacement,28,Heel Slides,26,108,10
+64,Patellar Surgery,123,Straight Leg Raise,32,140,20
+65,Total Knee Replacement,129,Seated Knee Extension,34,90,15
+48,Total Knee Replacement,16,Seated Knee Extension,32,107,8
+54,ACL Reconstruction,109,Mini Squat,48,116,17
+24,Patellar Surgery,21,Mini Squat,12,79,5
+20,ACL Reconstruction,13,Straight Leg Raise,37,85,7
+61,Total Knee Replacement,122,Seated Knee Extension,24,98,13
+31,Patellar Surgery,73,Mini Squat,33,100,11
+60,Patellar Surgery,100,Straight Leg Raise,33,113,19
+68,Meniscus Repair,139,Seated Knee Extension,21,110,12
+41,Meniscus Repair,70,Straight Leg Raise,32,115,11
+66,Patellar Surgery,99,Mini Squat,31,104,14
+33,Total Knee Replacement,54,Heel Slides,39,115,11
+73,Meniscus Repair,111,Straight Leg Raise,30,128,13
+61,Meniscus Repair,16,Mini Squat,13,108,6
+73,ACL Reconstruction,179,Mini Squat,26,108,19
+34,Total Knee Replacement,160,Straight Leg Raise,48,128,16
+33,Total Knee Replacement,51,Heel Slides,50,92,12
+39,ACL Reconstruction,90,Mini Squat,45,122,20
+38,ACL Reconstruction,37,Seated Knee Extension,28,102,11
+29,Meniscus Repair,138,Seated Knee Extension,41,140,16
+69,ACL Reconstruction,39,Mini Squat,16,85,15
+36,Patellar Surgery,89,Seated Knee Extension,48,119,9
+21,Patellar Surgery,16,Straight Leg Raise,33,115,7
+41,Patellar Surgery,89,Mini Squat,46,122,11
+22,Meniscus Repair,23,Straight Leg Raise,36,108,10
+60,Total Knee Replacement,144,Heel Slides,43,120,17
+70,ACL Reconstruction,92,Mini Squat,33,121,19
+35,ACL Reconstruction,134,Heel Slides,47,114,14
+31,Total Knee Replacement,96,Seated Knee Extension,37,97,17
+34,Total Knee Replacement,98,Mini Squat,26,115,13
+53,ACL Reconstruction,67,Heel Slides,28,134,8
+61,Patellar Surgery,23,Mini Squat,27,78,5
+47,ACL Reconstruction,50,Heel Slides,25,127,12
+30,Total Knee Replacement,161,Heel Slides,52,150,15
+40,ACL Reconstruction,124,Heel Slides,34,134,13
+22,ACL Reconstruction,101,Seated Knee Extension,46,103,15
+58,Patellar Surgery,26,Mini Squat,15,80,8
+24,Patellar Surgery,37,Mini Squat,21,122,14
+49,ACL Reconstruction,93,Straight Leg Raise,24,118,13
+23,ACL Reconstruction,106,Heel Slides,38,123,17
+58,Total Knee Replacement,101,Straight Leg Raise,27,90,16
+68,Meniscus Repair,80,Heel Slides,43,81,9
+38,Total Knee Replacement,56,Mini Squat,36,103,13
+54,Patellar Surgery,64,Straight Leg Raise,33,133,10
+67,Meniscus Repair,60,Mini Squat,42,89,8
+27,Meniscus Repair,57,Heel Slides,26,133,9
+60,Total Knee Replacement,64,Heel Slides,35,103,9
+73,ACL Reconstruction,107,Seated Knee Extension,30,107,12
+61,Patellar Surgery,116,Straight Leg Raise,39,114,14
+46,Patellar Surgery,129,Straight Leg Raise,37,120,15
+39,Total Knee Replacement,91,Mini Squat,46,106,17
+65,ACL Reconstruction,100,Seated Knee Extension,18,106,12
+57,Total Knee Replacement,36,Straight Leg Raise,29,129,8
+28,Patellar Surgery,180,Straight Leg Raise,54,118,18
+70,Patellar Surgery,66,Straight Leg Raise,28,88,14
+51,Patellar Surgery,123,Heel Slides,38,125,17
+53,Meniscus Repair,17,Mini Squat,35,78,10
+52,Total Knee Replacement,49,Seated Knee Extension,27,102,8
+20,ACL Reconstruction,44,Seated Knee Extension,24,133,14
+28,Total Knee Replacement,51,Straight Leg Raise,36,138,14
+70,ACL Reconstruction,46,Mini Squat,24,80,15
+43,ACL Reconstruction,41,Mini Squat,34,111,15
+26,Meniscus Repair,74,Seated Knee Extension,33,140,13
+47,Meniscus Repair,95,Straight Leg Raise,27,100,17
+24,Total Knee Replacement,146,Straight Leg Raise,53,126,16
+70,Total Knee Replacement,53,Straight Leg Raise,32,111,14
+53,Patellar Surgery,21,Straight Leg Raise,13,76,6
+41,Total Knee Replacement,62,Mini Squat,20,105,10
+51,Patellar Surgery,174,Heel Slides,37,130,15
+48,ACL Reconstruction,34,Straight Leg Raise,34,96,10
+47,Total Knee Replacement,165,Mini Squat,25,140,12
+34,Total Knee Replacement,48,Seated Knee Extension,35,96,10
+34,Patellar Surgery,150,Seated Knee Extension,46,123,19
+36,Meniscus Repair,107,Straight Leg Raise,40,95,20
+38,ACL Reconstruction,32,Mini Squat,37,108,13
+49,Patellar Surgery,25,Mini Squat,33,114,9
+74,ACL Reconstruction,154,Straight Leg Raise,23,109,16
+54,ACL Reconstruction,127,Straight Leg Raise,47,118,15
+28,ACL Reconstruction,151,Mini Squat,45,146,20
+63,ACL Reconstruction,16,Heel Slides,10,78,5
+49,ACL Reconstruction,175,Heel Slides,49,109,17
+64,Total Knee Replacement,161,Mini Squat,29,98,16
+57,ACL Reconstruction,136,Seated Knee Extension,43,142,18
+68,Total Knee Replacement,107,Seated Knee Extension,33,80,14
+61,Total Knee Replacement,104,Mini Squat,34,102,14
+20,ACL Reconstruction,55,Straight Leg Raise,44,130,9
+42,ACL Reconstruction,14,Mini Squat,27,113,7
+75,Meniscus Repair,167,Seated Knee Extension,37,93,17
+66,Meniscus Repair,141,Seated Knee Extension,43,135,15
+52,ACL Reconstruction,88,Mini Squat,32,92,11
+41,Total Knee Replacement,154,Seated Knee Extension,40,145,16
+75,Total Knee Replacement,101,Straight Leg Raise,30,116,17
+64,Meniscus Repair,148,Straight Leg Raise,38,105,16
+46,Total Knee Replacement,89,Straight Leg Raise,38,103,13
+63,Meniscus Repair,26,Seated Knee Extension,25,103,7
+62,Meniscus Repair,150,Mini Squat,21,139,14
+42,Total Knee Replacement,17,Seated Knee Extension,33,101,6
+62,ACL Reconstruction,142,Mini Squat,42,91,20
+71,ACL Reconstruction,99,Seated Knee Extension,29,89,14
+31,Meniscus Repair,19,Mini Squat,29,77,5
+25,Total Knee Replacement,47,Heel Slides,30,108,9
+70,Meniscus Repair,93,Straight Leg Raise,16,122,12
+23,Meniscus Repair,46,Straight Leg Raise,44,99,13
+74,Patellar Surgery,146,Heel Slides,30,90,19
+47,Total Knee Replacement,143,Straight Leg Raise,37,133,18
+24,Meniscus Repair,100,Seated Knee Extension,38,111,18
+59,Patellar Surgery,148,Straight Leg Raise,55,118,13
+74,Total Knee Replacement,176,Heel Slides,38,100,13
+67,Meniscus Repair,40,Straight Leg Raise,18,91,12
+30,Meniscus Repair,77,Straight Leg Raise,27,137,11
+69,Total Knee Replacement,72,Seated Knee Extension,26,103,10
+26,Meniscus Repair,105,Heel Slides,43,123,15
+34,ACL Reconstruction,78,Heel Slides,33,120,11
+65,ACL Reconstruction,95,Heel Slides,39,109,16
+54,Meniscus Repair,167,Mini Squat,48,127,20
+35,Total Knee Replacement,27,Seated Knee Extension,31,77,5
+22,Patellar Surgery,159,Seated Knee Extension,37,122,13
+25,Patellar Surgery,24,Straight Leg Raise,19,107,8
+62,Total Knee Replacement,52,Mini Squat,44,96,15
+56,ACL Reconstruction,134,Straight Leg Raise,29,122,15
+37,ACL Reconstruction,144,Seated Knee Extension,45,110,15
+46,Total Knee Replacement,54,Mini Squat,42,117,8
+71,ACL Reconstruction,18,Mini Squat,16,110,7
+50,ACL Reconstruction,141,Seated Knee Extension,27,100,16
+18,Meniscus Repair,156,Heel Slides,33,128,15
+38,ACL Reconstruction,25,Straight Leg Raise,31,99,9
+62,Patellar Surgery,167,Seated Knee Extension,40,101,17
+62,Meniscus Repair,163,Seated Knee Extension,20,115,12
+35,Patellar Surgery,69,Mini Squat,43,91,9
+62,Total Knee Replacement,12,Mini Squat,17,74,8
+41,ACL Reconstruction,101,Seated Knee Extension,47,115,12
+18,Total Knee Replacement,127,Heel Slides,51,123,17
+51,ACL Reconstruction,159,Heel Slides,49,127,20
+33,Patellar Surgery,139,Straight Leg Raise,43,106,13
+19,ACL Reconstruction,149,Mini Squat,42,128,20
+63,Total Knee Replacement,57,Heel Slides,27,103,13
+60,ACL Reconstruction,39,Straight Leg Raise,22,110,15
+33,Patellar Surgery,11,Heel Slides,13,110,9
+19,Total Knee Replacement,36,Heel Slides,38,116,9
+68,ACL Reconstruction,105,Straight Leg Raise,38,91,17
+49,Patellar Surgery,21,Mini Squat,25,118,7
+57,ACL Reconstruction,17,Heel Slides,33,103,9
+60,ACL Reconstruction,176,Straight Leg Raise,53,139,20
+56,ACL Reconstruction,50,Straight Leg Raise,27,91,14
+55,Meniscus Repair,62,Seated Knee Extension,37,140,11
+60,Total Knee Replacement,167,Mini Squat,28,139,15
+54,Patellar Surgery,25,Seated Knee Extension,27,89,9
+74,Patellar Surgery,125,Mini Squat,37,138,12
+44,Meniscus Repair,77,Seated Knee Extension,39,119,10
+39,Meniscus Repair,93,Straight Leg Raise,33,97,15
+70,Patellar Surgery,30,Seated Knee Extension,38,115,9
+49,Patellar Surgery,59,Straight Leg Raise,28,116,8
+58,Patellar Surgery,51,Heel Slides,39,121,14
+52,ACL Reconstruction,125,Heel Slides,50,146,16
+58,Total Knee Replacement,180,Straight Leg Raise,32,150,19
+61,ACL Reconstruction,41,Seated Knee Extension,18,123,12
+48,Meniscus Repair,135,Heel Slides,49,144,12
+35,Total Knee Replacement,81,Mini Squat,45,90,9
+35,Meniscus Repair,140,Straight Leg Raise,29,105,19
+74,ACL Reconstruction,102,Straight Leg Raise,45,130,14
+45,Total Knee Replacement,14,Seated Knee Extension,26,107,6
+25,Total Knee Replacement,55,Heel Slides,34,100,11
+25,Total Knee Replacement,10,Straight Leg Raise,34,78,5
+38,Patellar Surgery,104,Seated Knee Extension,45,133,16
+58,Meniscus Repair,176,Straight Leg Raise,27,149,15
+36,Total Knee Replacement,116,Straight Leg Raise,29,109,15
+41,Meniscus Repair,104,Seated Knee Extension,32,91,20
+73,Meniscus Repair,16,Straight Leg Raise,10,92,10
+71,Meniscus Repair,156,Heel Slides,50,127,16
+52,Total Knee Replacement,73,Seated Knee Extension,24,110,13
+37,Patellar Surgery,125,Straight Leg Raise,52,146,18
+47,Patellar Surgery,104,Straight Leg Raise,31,133,12
+56,ACL Reconstruction,102,Straight Leg Raise,21,118,17
+61,ACL Reconstruction,42,Mini Squat,20,130,9
+21,ACL Reconstruction,128,Seated Knee Extension,32,124,17
+34,ACL Reconstruction,174,Seated Knee Extension,51,112,13
+59,Total Knee Replacement,157,Seated Knee Extension,26,106,12
+39,Total Knee Replacement,155,Straight Leg Raise,54,118,20
+26,ACL Reconstruction,151,Seated Knee Extension,52,147,19
+60,Patellar Surgery,15,Straight Leg Raise,13,101,6
+75,Patellar Surgery,83,Mini Squat,25,104,10
+71,ACL Reconstruction,136,Straight Leg Raise,50,135,15
+57,ACL Reconstruction,97,Straight Leg Raise,50,99,12
+47,ACL Reconstruction,154,Seated Knee Extension,26,113,18
+42,Total Knee Replacement,107,Seated Knee Extension,25,123,19
+30,Patellar Surgery,93,Seated Knee Extension,41,95,17
+39,ACL Reconstruction,177,Heel Slides,35,137,12
+56,Meniscus Repair,132,Straight Leg Raise,43,119,13
+68,Total Knee Replacement,69,Seated Knee Extension,16,99,9
+64,Patellar Surgery,121,Mini Squat,32,132,14
+23,Meniscus Repair,127,Mini Squat,29,114,18
+52,Meniscus Repair,150,Heel Slides,43,115,19
+49,Patellar Surgery,128,Mini Squat,42,116,18
+34,ACL Reconstruction,133,Mini Squat,35,125,15
+74,ACL Reconstruction,152,Seated Knee Extension,22,129,13
+74,ACL Reconstruction,13,Mini Squat,25,75,7
+58,Meniscus Repair,149,Seated Knee Extension,30,104,20
+38,Total Knee Replacement,67,Straight Leg Raise,49,122,9
+68,ACL Reconstruction,104,Heel Slides,31,89,19
+38,Meniscus Repair,16,Mini Squat,37,102,9
+21,Patellar Surgery,109,Seated Knee Extension,31,101,17
+49,Total Knee Replacement,59,Mini Squat,23,104,9
+19,Total Knee Replacement,90,Seated Knee Extension,35,93,17
+36,Meniscus Repair,137,Seated Knee Extension,54,120,15
+72,ACL Reconstruction,173,Heel Slides,36,124,18
+58,ACL Reconstruction,180,Straight Leg Raise,53,147,13
+54,Patellar Surgery,173,Heel Slides,53,143,16
+48,Patellar Surgery,174,Seated Knee Extension,27,126,16
+74,Patellar Surgery,137,Mini Squat,41,101,16
+52,Total Knee Replacement,139,Mini Squat,38,149,19
+31,Patellar Surgery,61,Mini Squat,35,140,10
+39,Total Knee Replacement,127,Heel Slides,48,142,18
+30,Patellar Surgery,159,Straight Leg Raise,52,139,17
+32,Meniscus Repair,88,Straight Leg Raise,26,121,8
+70,Total Knee Replacement,69,Seated Knee Extension,45,114,9
+31,Patellar Surgery,41,Heel Slides,50,111,12
+19,ACL Reconstruction,111,Straight Leg Raise,24,93,16
+56,ACL Reconstruction,36,Heel Slides,26,108,12
+24,Total Knee Replacement,53,Mini Squat,50,94,14
+40,ACL Reconstruction,174,Seated Knee Extension,53,145,16
+32,Patellar Surgery,55,Seated Knee Extension,47,121,10
+42,Patellar Surgery,104,Heel Slides,29,96,13
+49,ACL Reconstruction,75,Seated Knee Extension,34,131,14
+42,ACL Reconstruction,45,Mini Squat,37,104,11
+54,ACL Reconstruction,32,Mini Squat,48,104,8
+59,Total Knee Replacement,145,Seated Knee Extension,47,135,19
+58,Meniscus Repair,165,Straight Leg Raise,49,120,15
+18,Meniscus Repair,176,Straight Leg Raise,51,112,14
+31,ACL Reconstruction,101,Seated Knee Extension,22,122,13
+36,ACL Reconstruction,12,Seated Knee Extension,40,80,9
+72,Total Knee Replacement,66,Mini Squat,16,94,13
+32,Meniscus Repair,173,Heel Slides,37,120,15
+52,Total Knee Replacement,10,Mini Squat,17,75,8
+51,ACL Reconstruction,164,Heel Slides,29,137,17
+59,Total Knee Replacement,39,Heel Slides,48,93,10
+47,Total Knee Replacement,85,Mini Squat,50,112,11
+25,Meniscus Repair,164,Heel Slides,51,139,14
+75,Patellar Surgery,12,Mini Squat,25,81,9
+22,Total Knee Replacement,109,Heel Slides,28,104,17
+21,Patellar Surgery,44,Heel Slides,49,131,11
+47,Total Knee Replacement,47,Heel Slides,44,109,13
+73,Patellar Surgery,160,Heel Slides,33,103,12
+27,Patellar Surgery,106,Mini Squat,33,110,20
+50,Meniscus Repair,49,Mini Squat,26,138,9
+27,Total Knee Replacement,167,Mini Squat,47,108,15
+73,ACL Reconstruction,103,Mini Squat,38,105,13
+47,Patellar Surgery,32,Mini Squat,29,106,12
+42,Patellar Surgery,169,Straight Leg Raise,32,117,20
+47,Total Knee Replacement,140,Heel Slides,29,135,15
+70,Total Knee Replacement,157,Mini Squat,48,114,18
+45,ACL Reconstruction,42,Straight Leg Raise,40,97,8
+18,Total Knee Replacement,127,Seated Knee Extension,50,146,14
+35,Total Knee Replacement,180,Straight Leg Raise,54,146,16
+25,Patellar Surgery,55,Seated Knee Extension,24,103,15
+28,Meniscus Repair,44,Mini Squat,24,113,12
+57,ACL Reconstruction,59,Straight Leg Raise,40,118,12
+21,Meniscus Repair,94,Straight Leg Raise,20,136,14
+36,ACL Reconstruction,140,Seated Knee Extension,41,147,12
+59,ACL Reconstruction,61,Straight Leg Raise,20,119,9
+63,Meniscus Repair,138,Mini Squat,44,97,14
+55,Patellar Surgery,88,Heel Slides,34,103,14
+19,Total Knee Replacement,160,Seated Knee Extension,34,127,16
+57,Total Knee Replacement,92,Heel Slides,37,126,20
+61,Patellar Surgery,151,Straight Leg Raise,47,129,13
+67,Patellar Surgery,127,Straight Leg Raise,47,133,16
+34,ACL Reconstruction,158,Heel Slides,37,125,15
+46,ACL Reconstruction,158,Mini Squat,30,107,14
+30,Total Knee Replacement,112,Mini Squat,35,132,12
+66,Meniscus Repair,81,Seated Knee Extension,25,114,15
+74,Patellar Surgery,62,Heel Slides,24,102,11
+73,ACL Reconstruction,144,Mini Squat,46,137,14
+21,Meniscus Repair,151,Heel Slides,31,145,18
+31,ACL Reconstruction,32,Seated Knee Extension,45,119,12
+57,Total Knee Replacement,123,Heel Slides,48,145,18
+74,Total Knee Replacement,40,Straight Leg Raise,26,116,13
+54,Meniscus Repair,84,Mini Squat,28,110,8
+33,Total Knee Replacement,158,Straight Leg Raise,44,105,12
+50,ACL Reconstruction,46,Seated Knee Extension,26,122,9
+46,Total Knee Replacement,31,Straight Leg Raise,35,115,13
+66,Meniscus Repair,102,Heel Slides,37,118,20
+29,Meniscus Repair,167,Seated Knee Extension,49,140,12
+57,Meniscus Repair,154,Seated Knee Extension,45,148,20
+19,Patellar Surgery,147,Seated Knee Extension,29,118,20
+51,ACL Reconstruction,18,Seated Knee Extension,26,77,5
+50,ACL Reconstruction,19,Mini Squat,14,76,7
+63,Total Knee Replacement,97,Heel Slides,16,104,16
+68,Meniscus Repair,124,Straight Leg Raise,35,134,13
+69,Meniscus Repair,46,Straight Leg Raise,17,101,8
+18,Total Knee Replacement,88,Straight Leg Raise,46,90,13
+42,Total Knee Replacement,33,Seated Knee Extension,49,99,13
+50,Patellar Surgery,151,Mini Squat,29,129,19
+44,Patellar Surgery,15,Heel Slides,36,95,8
+62,ACL Reconstruction,16,Straight Leg Raise,10,78,9
+34,Patellar Surgery,38,Straight Leg Raise,34,92,10
+48,ACL Reconstruction,29,Seated Knee Extension,15,87,10
+55,ACL Reconstruction,150,Seated Knee Extension,52,138,14
+62,Meniscus Repair,34,Heel Slides,36,115,13
+53,Meniscus Repair,38,Seated Knee Extension,23,111,15
+69,Total Knee Replacement,133,Seated Knee Extension,37,103,20
+19,Patellar Surgery,70,Mini Squat,28,104,13
+22,Patellar Surgery,177,Straight Leg Raise,53,105,18
+75,ACL Reconstruction,101,Heel Slides,29,82,20
+37,Meniscus Repair,81,Straight Leg Raise,29,107,10
+36,Meniscus Repair,131,Seated Knee Extension,39,142,19
+27,Meniscus Repair,127,Straight Leg Raise,35,136,18
+62,ACL Reconstruction,176,Straight Leg Raise,25,98,12
+41,ACL Reconstruction,15,Mini Squat,40,116,6
+45,Total Knee Replacement,110,Seated Knee Extension,21,117,16
+69,Total Knee Replacement,33,Heel Slides,17,119,8
+55,Patellar Surgery,12,Heel Slides,30,74,10
+33,Meniscus Repair,156,Heel Slides,54,132,20
+71,ACL Reconstruction,121,Heel Slides,23,103,18
+23,Meniscus Repair,26,Heel Slides,34,120,10
+43,Total Knee Replacement,125,Seated Knee Extension,25,121,20
+42,ACL Reconstruction,180,Seated Knee Extension,26,145,17
+57,Total Knee Replacement,48,Seated Knee Extension,34,122,11
+28,Patellar Surgery,145,Straight Leg Raise,41,147,12
+71,ACL Reconstruction,81,Heel Slides,19,109,12
+33,Meniscus Repair,99,Heel Slides,31,107,14
+54,Patellar Surgery,20,Mini Squat,10,112,10
+66,Total Knee Replacement,41,Seated Knee Extension,30,81,9
+55,Total Knee Replacement,160,Heel Slides,54,128,12
+41,Meniscus Repair,22,Heel Slides,37,98,5
+31,ACL Reconstruction,118,Straight Leg Raise,24,111,14
+48,Total Knee Replacement,55,Heel Slides,40,131,15
+48,Meniscus Repair,131,Heel Slides,44,132,13
+66,Patellar Surgery,160,Heel Slides,34,138,19
+19,Total Knee Replacement,148,Straight Leg Raise,33,102,16
+61,Patellar Surgery,30,Seated Knee Extension,35,92,8
+55,Meniscus Repair,64,Straight Leg Raise,23,111,8
+31,Total Knee Replacement,162,Heel Slides,55,104,13
+31,Patellar Surgery,65,Straight Leg Raise,39,139,13
+21,Total Knee Replacement,66,Straight Leg Raise,21,131,10
+54,Total Knee Replacement,104,Seated Knee Extension,26,126,14
+34,Patellar Surgery,36,Straight Leg Raise,30,109,13
+26,Patellar Surgery,61,Straight Leg Raise,26,125,13
+68,Patellar Surgery,154,Seated Knee Extension,26,134,15
+58,Meniscus Repair,177,Straight Leg Raise,55,103,16
+27,ACL Reconstruction,157,Seated Knee Extension,51,103,18
+53,Meniscus Repair,137,Heel Slides,38,134,15
+49,Meniscus Repair,116,Heel Slides,45,135,12
+34,Total Knee Replacement,38,Straight Leg Raise,28,103,14
+67,Total Knee Replacement,20,Straight Leg Raise,17,87,7
+56,Meniscus Repair,43,Straight Leg Raise,47,116,13
+28,ACL Reconstruction,103,Straight Leg Raise,40,129,20
+49,Patellar Surgery,151,Straight Leg Raise,45,100,20
+58,Total Knee Replacement,75,Seated Knee Extension,47,116,10
+32,Total Knee Replacement,59,Heel Slides,38,117,10
+67,Total Knee Replacement,132,Heel Slides,43,112,20
+46,Meniscus Repair,58,Seated Knee Extension,35,124,12
+32,Meniscus Repair,84,Mini Squat,35,120,11
+70,ACL Reconstruction,47,Heel Slides,32,84,10
+38,Total Knee Replacement,161,Seated Knee Extension,35,133,17
+66,Patellar Surgery,108,Seated Knee Extension,27,97,14
+34,Meniscus Repair,104,Straight Leg Raise,32,123,20
+45,ACL Reconstruction,38,Seated Knee Extension,24,118,13
+67,Patellar Surgery,152,Seated Knee Extension,31,101,12
+58,Patellar Surgery,130,Mini Squat,46,125,20
+34,ACL Reconstruction,70,Seated Knee Extension,35,110,12
+58,Total Knee Replacement,136,Heel Slides,38,137,18
+39,Patellar Surgery,48,Mini Squat,26,134,13
+24,Total Knee Replacement,10,Mini Squat,39,112,8
+61,ACL Reconstruction,169,Mini Squat,30,91,20
+27,ACL Reconstruction,37,Straight Leg Raise,32,103,10
+52,Patellar Surgery,99,Mini Squat,34,116,17
+59,Total Knee Replacement,20,Heel Slides,35,82,7
+63,Meniscus Repair,126,Mini Squat,21,129,13
+18,Patellar Surgery,41,Seated Knee Extension,33,124,11
+61,Patellar Surgery,167,Heel Slides,46,90,17
+54,Patellar Surgery,65,Mini Squat,31,101,15
+50,Meniscus Repair,117,Mini Squat,45,100,13
+58,Meniscus Repair,156,Heel Slides,40,146,15
+49,Meniscus Repair,158,Heel Slides,32,108,14
+21,ACL Reconstruction,74,Mini Squat,49,112,10
+69,Total Knee Replacement,23,Straight Leg Raise,27,83,7
+37,ACL Reconstruction,82,Straight Leg Raise,27,118,14
+71,ACL Reconstruction,82,Seated Knee Extension,27,104,11
+55,Meniscus Repair,61,Straight Leg Raise,31,131,14
+52,Patellar Surgery,34,Straight Leg Raise,28,119,15
+38,Meniscus Repair,94,Straight Leg Raise,21,120,16
+60,ACL Reconstruction,12,Heel Slides,11,107,9
+73,Patellar Surgery,146,Seated Knee Extension,24,110,15
+34,Meniscus Repair,153,Straight Leg Raise,38,107,17
+34,Patellar Surgery,91,Seated Knee Extension,45,127,20
+73,Patellar Surgery,132,Mini Squat,50,98,20
+51,Meniscus Repair,12,Mini Squat,35,98,8
+72,Meniscus Repair,134,Straight Leg Raise,48,103,18
+23,Meniscus Repair,68,Seated Knee Extension,23,115,8
+44,Patellar Surgery,167,Straight Leg Raise,30,108,19
+68,Patellar Surgery,85,Heel Slides,44,101,15
+35,Meniscus Repair,137,Straight Leg Raise,31,114,20
+51,ACL Reconstruction,96,Seated Knee Extension,29,117,15
+68,Meniscus Repair,157,Mini Squat,20,120,18
+22,ACL Reconstruction,146,Heel Slides,35,137,16
+54,ACL Reconstruction,33,Straight Leg Raise,49,136,13
+41,Meniscus Repair,75,Seated Knee Extension,30,137,8
+66,Meniscus Repair,82,Seated Knee Extension,40,107,10
+71,Meniscus Repair,155,Mini Squat,34,133,15
+47,ACL Reconstruction,151,Heel Slides,39,102,15
+18,ACL Reconstruction,49,Heel Slides,48,125,9
+35,Patellar Surgery,135,Heel Slides,45,125,19
+28,ACL Reconstruction,59,Heel Slides,39,97,12
+38,ACL Reconstruction,20,Mini Squat,37,108,9
+21,Patellar Surgery,104,Mini Squat,43,132,12
+63,Patellar Surgery,138,Heel Slides,42,99,16
+42,Patellar Surgery,36,Seated Knee Extension,41,99,14
+54,Total Knee Replacement,174,Heel Slides,52,104,18
+41,Meniscus Repair,168,Straight Leg Raise,53,126,16
+61,Meniscus Repair,138,Seated Knee Extension,26,106,18
+52,Meniscus Repair,52,Straight Leg Raise,32,129,13
+71,ACL Reconstruction,144,Straight Leg Raise,20,118,18
+23,Patellar Surgery,137,Mini Squat,55,112,14
+54,ACL Reconstruction,88,Heel Slides,40,139,13
+24,Total Knee Replacement,108,Heel Slides,30,130,18
+68,Total Knee Replacement,140,Straight Leg Raise,36,96,18
+30,Total Knee Replacement,32,Mini Squat,23,123,10
+37,Total Knee Replacement,10,Straight Leg Raise,15,102,6
+46,Patellar Surgery,139,Heel Slides,27,131,19
+60,ACL Reconstruction,135,Heel Slides,36,111,12
+31,Total Knee Replacement,45,Mini Squat,47,137,11
+32,Meniscus Repair,156,Straight Leg Raise,35,143,20
+26,Total Knee Replacement,95,Mini Squat,48,106,12
+51,Patellar Surgery,131,Heel Slides,49,108,13
+63,Total Knee Replacement,24,Heel Slides,33,80,6
+41,Meniscus Repair,18,Heel Slides,37,102,8
+75,Meniscus Repair,176,Heel Slides,27,116,15
+29,Patellar Surgery,67,Straight Leg Raise,38,139,10
+31,Total Knee Replacement,154,Straight Leg Raise,29,149,17
+18,Total Knee Replacement,138,Mini Squat,28,138,17
+22,Patellar Surgery,42,Heel Slides,23,112,13
+67,Meniscus Repair,45,Mini Squat,33,92,8
+59,ACL Reconstruction,85,Straight Leg Raise,42,140,12
+61,ACL Reconstruction,163,Straight Leg Raise,32,127,14
+31,Meniscus Repair,62,Mini Squat,29,127,10
+42,Total Knee Replacement,110,Straight Leg Raise,49,130,15
+36,Total Knee Replacement,134,Mini Squat,34,126,15
+38,Patellar Surgery,43,Seated Knee Extension,36,97,9
+30,Meniscus Repair,84,Straight Leg Raise,50,137,13
+48,ACL Reconstruction,31,Mini Squat,37,113,11
+38,ACL Reconstruction,62,Heel Slides,24,137,13
+36,Patellar Surgery,164,Straight Leg Raise,49,145,14
+72,Patellar Surgery,60,Straight Leg Raise,20,114,8
+61,ACL Reconstruction,124,Straight Leg Raise,20,125,12
+70,Patellar Surgery,27,Mini Squat,10,75,9
+19,ACL Reconstruction,86,Seated Knee Extension,39,117,11
+67,Meniscus Repair,25,Mini Squat,24,103,8
+20,Meniscus Repair,114,Mini Squat,25,125,12
+21,Total Knee Replacement,50,Heel Slides,30,99,8
+47,ACL Reconstruction,49,Heel Slides,25,109,10
+62,ACL Reconstruction,90,Straight Leg Raise,31,105,15
+68,ACL Reconstruction,160,Straight Leg Raise,30,134,19
+51,Patellar Surgery,116,Mini Squat,41,138,18
+18,ACL Reconstruction,139,Mini Squat,43,143,17
+51,Total Knee Replacement,137,Heel Slides,51,133,17
+27,Patellar Surgery,105,Straight Leg Raise,23,114,17
+45,Meniscus Repair,111,Seated Knee Extension,28,94,16
+34,Total Knee Replacement,67,Mini Squat,46,111,10
+29,Meniscus Repair,55,Seated Knee Extension,33,124,11
+62,ACL Reconstruction,28,Mini Squat,20,75,7
+46,Total Knee Replacement,112,Straight Leg Raise,44,96,16
+73,Meniscus Repair,85,Straight Leg Raise,17,104,14
+43,Total Knee Replacement,71,Mini Squat,32,119,9
+44,ACL Reconstruction,57,Seated Knee Extension,50,118,10
+47,Patellar Surgery,97,Heel Slides,46,139,19
+54,Patellar Surgery,140,Heel Slides,51,109,20
+54,ACL Reconstruction,99,Seated Knee Extension,28,127,12
+19,Total Knee Replacement,77,Heel Slides,28,106,11
+27,Meniscus Repair,60,Heel Slides,47,116,10
+50,Meniscus Repair,171,Heel Slides,41,112,18
+46,Meniscus Repair,146,Heel Slides,36,146,13
+39,Total Knee Replacement,15,Mini Squat,31,90,8
+27,Meniscus Repair,92,Straight Leg Raise,37,117,17
+24,Meniscus Repair,36,Straight Leg Raise,32,112,8
+41,Total Knee Replacement,179,Straight Leg Raise,53,112,12
+67,Total Knee Replacement,178,Seated Knee Extension,49,119,18
+22,Meniscus Repair,174,Mini Squat,47,109,13
+25,Total Knee Replacement,115,Seated Knee Extension,34,100,13
+46,Meniscus Repair,67,Straight Leg Raise,26,128,10
+18,Patellar Surgery,68,Seated Knee Extension,27,112,13
+40,Meniscus Repair,51,Mini Squat,22,123,15
+74,ACL Reconstruction,137,Mini Squat,43,135,20
+38,Total Knee Replacement,91,Straight Leg Raise,47,113,20
+48,ACL Reconstruction,127,Straight Leg Raise,54,101,19
+34,Meniscus Repair,178,Straight Leg Raise,30,139,19
+70,Meniscus Repair,152,Heel Slides,24,130,17
+57,Patellar Surgery,129,Seated Knee Extension,40,104,15
+73,Meniscus Repair,31,Seated Knee Extension,37,97,12
+54,Meniscus Repair,115,Heel Slides,32,114,15
+51,ACL Reconstruction,11,Seated Knee Extension,25,72,10
+34,Meniscus Repair,43,Seated Knee Extension,44,109,8
+59,Patellar Surgery,45,Mini Squat,48,131,14
+54,Meniscus Repair,173,Seated Knee Extension,33,134,17
+64,Patellar Surgery,147,Seated Knee Extension,39,108,12
+44,Total Knee Replacement,119,Mini Squat,36,110,13
+44,Patellar Surgery,122,Straight Leg Raise,33,120,19
+32,ACL Reconstruction,91,Straight Leg Raise,46,140,19
+22,Meniscus Repair,152,Mini Squat,54,135,15
+38,ACL Reconstruction,174,Mini Squat,31,142,18
+54,Meniscus Repair,64,Straight Leg Raise,31,134,10
+32,Meniscus Repair,35,Seated Knee Extension,26,119,12
+56,Total Knee Replacement,177,Seated Knee Extension,34,118,14
+60,Meniscus Repair,152,Seated Knee Extension,52,109,20
+51,Patellar Surgery,144,Seated Knee Extension,47,134,18
+39,Total Knee Replacement,112,Heel Slides,27,133,13
+54,Total Knee Replacement,27,Heel Slides,33,89,6
+64,Patellar Surgery,136,Heel Slides,31,94,17
+23,ACL Reconstruction,150,Straight Leg Raise,25,141,13
+64,ACL Reconstruction,39,Seated Knee Extension,24,125,13
+55,Patellar Surgery,168,Mini Squat,26,115,19
+23,Patellar Surgery,55,Seated Knee Extension,27,108,8
+58,ACL Reconstruction,139,Mini Squat,42,128,17
+66,Patellar Surgery,75,Seated Knee Extension,26,82,10
+55,ACL Reconstruction,110,Heel Slides,35,135,16
+32,Meniscus Repair,107,Mini Squat,41,126,14
+47,Total Knee Replacement,137,Mini Squat,40,141,19
+55,Meniscus Repair,119,Heel Slides,33,139,15
+22,Meniscus Repair,74,Straight Leg Raise,24,104,9
+34,ACL Reconstruction,79,Heel Slides,47,91,11
+75,ACL Reconstruction,22,Heel Slides,11,106,10
+72,Total Knee Replacement,179,Straight Leg Raise,23,124,19
+70,ACL Reconstruction,89,Seated Knee Extension,28,110,13
+25,Patellar Surgery,123,Seated Knee Extension,50,114,17
+59,ACL Reconstruction,172,Straight Leg Raise,34,101,15
+66,Meniscus Repair,84,Straight Leg Raise,30,87,14
+50,Patellar Surgery,46,Straight Leg Raise,28,92,8
+51,ACL Reconstruction,74,Mini Squat,26,95,15
+60,Total Knee Replacement,166,Seated Knee Extension,31,139,15
+28,Meniscus Repair,62,Seated Knee Extension,36,131,10
+32,ACL Reconstruction,90,Straight Leg Raise,34,114,12
+35,Total Knee Replacement,81,Mini Squat,20,138,9
+18,ACL Reconstruction,92,Seated Knee Extension,36,112,17
+27,Patellar Surgery,69,Seated Knee Extension,40,102,11
+31,Meniscus Repair,111,Heel Slides,48,90,17
+69,ACL Reconstruction,83,Heel Slides,29,88,10
+74,Total Knee Replacement,98,Straight Leg Raise,40,124,14
+34,ACL Reconstruction,129,Heel Slides,38,138,14
+34,ACL Reconstruction,15,Heel Slides,29,118,8
+19,Total Knee Replacement,103,Heel Slides,25,90,15
+61,Patellar Surgery,142,Seated Knee Extension,30,124,13
+45,Total Knee Replacement,128,Straight Leg Raise,49,111,16
+33,Patellar Surgery,166,Straight Leg Raise,36,134,15
+19,Total Knee Replacement,34,Seated Knee Extension,21,132,8
+34,Patellar Surgery,11,Straight Leg Raise,36,92,5
+69,Meniscus Repair,13,Mini Squat,21,73,5
+26,Patellar Surgery,80,Heel Slides,37,116,15
+46,ACL Reconstruction,150,Heel Slides,39,149,16
+31,Patellar Surgery,58,Seated Knee Extension,32,130,12
+55,Total Knee Replacement,108,Mini Squat,37,96,15
+49,Total Knee Replacement,165,Straight Leg Raise,41,112,14
+63,Meniscus Repair,67,Straight Leg Raise,26,122,10
+74,Total Knee Replacement,160,Mini Squat,23,132,16
+57,ACL Reconstruction,24,Seated Knee Extension,35,77,10
+35,Patellar Surgery,106,Heel Slides,23,128,15
+24,Patellar Surgery,16,Seated Knee Extension,38,118,10
+62,Patellar Surgery,107,Heel Slides,33,113,12
+57,ACL Reconstruction,60,Straight Leg Raise,20,138,13
+18,Patellar Surgery,66,Mini Squat,41,90,15
+53,ACL Reconstruction,175,Mini Squat,35,123,17
+44,Meniscus Repair,118,Straight Leg Raise,36,97,15
+21,Patellar Surgery,177,Heel Slides,46,128,13
+58,Meniscus Repair,151,Mini Squat,51,123,16
+61,Patellar Surgery,71,Seated Knee Extension,37,122,14
+74,Total Knee Replacement,57,Mini Squat,43,93,8
+42,Meniscus Repair,156,Seated Knee Extension,42,116,20
+46,Total Knee Replacement,15,Mini Squat,34,79,10
+31,Meniscus Repair,143,Straight Leg Raise,35,111,17
+42,Total Knee Replacement,77,Mini Squat,41,126,12
+30,ACL Reconstruction,18,Seated Knee Extension,36,82,10
+36,ACL Reconstruction,82,Seated Knee Extension,48,123,12
+49,ACL Reconstruction,140,Mini Squat,48,127,13
+71,Total Knee Replacement,120,Mini Squat,27,107,20
+73,Meniscus Repair,122,Seated Knee Extension,29,123,15
+58,Meniscus Repair,144,Straight Leg Raise,25,111,15
+20,Meniscus Repair,103,Mini Squat,26,92,15
+66,Meniscus Repair,160,Heel Slides,20,119,16
+30,Patellar Surgery,124,Seated Knee Extension,39,132,16
+55,Meniscus Repair,71,Straight Leg Raise,42,115,15
+26,Meniscus Repair,28,Mini Squat,15,92,5
+50,Total Knee Replacement,177,Straight Leg Raise,51,144,14
+67,Patellar Surgery,104,Mini Squat,16,125,17
+73,Total Knee Replacement,53,Mini Squat,22,101,10
+31,Patellar Surgery,107,Heel Slides,45,93,15
+30,Total Knee Replacement,125,Seated Knee Extension,51,110,18
+72,ACL Reconstruction,156,Straight Leg Raise,34,114,20
+35,ACL Reconstruction,131,Mini Squat,40,101,17
+71,ACL Reconstruction,86,Heel Slides,31,89,11
+31,Meniscus Repair,161,Mini Squat,29,121,18
+57,Patellar Surgery,17,Straight Leg Raise,32,91,10
+52,Total Knee Replacement,52,Mini Squat,37,94,14
+63,Meniscus Repair,18,Mini Squat,33,82,10
+29,ACL Reconstruction,27,Heel Slides,36,87,5
+67,ACL Reconstruction,101,Straight Leg Raise,27,99,18
+42,ACL Reconstruction,50,Seated Knee Extension,34,116,9
+68,Patellar Surgery,162,Mini Squat,37,96,20
+63,Meniscus Repair,71,Seated Knee Extension,33,117,15
+63,Meniscus Repair,18,Heel Slides,10,99,6
+66,Meniscus Repair,93,Straight Leg Raise,24,121,16
+45,ACL Reconstruction,74,Straight Leg Raise,28,130,14
+56,Meniscus Repair,54,Straight Leg Raise,23,129,13
+69,ACL Reconstruction,155,Heel Slides,43,131,18
+26,Patellar Surgery,63,Heel Slides,27,110,12
+51,Total Knee Replacement,14,Mini Squat,21,101,8
+54,Patellar Surgery,67,Heel Slides,22,103,11
+23,ACL Reconstruction,45,Heel Slides,45,103,8
+23,ACL Reconstruction,152,Mini Squat,30,149,16
+57,ACL Reconstruction,140,Mini Squat,30,108,16
+58,Total Knee Replacement,45,Mini Squat,28,114,11
+49,Patellar Surgery,13,Mini Squat,24,79,6
+51,ACL Reconstruction,140,Heel Slides,40,136,17
+29,Total Knee Replacement,112,Heel Slides,37,131,20
+18,Patellar Surgery,137,Straight Leg Raise,38,100,18
+25,Patellar Surgery,111,Heel Slides,36,100,19
+54,Patellar Surgery,112,Seated Knee Extension,42,133,14
+20,ACL Reconstruction,34,Straight Leg Raise,44,90,9
+52,ACL Reconstruction,46,Heel Slides,21,109,14
+61,Meniscus Repair,22,Seated Knee Extension,23,98,9
+70,ACL Reconstruction,58,Heel Slides,31,103,10
+56,Meniscus Repair,148,Heel Slides,29,114,17
+68,Total Knee Replacement,29,Mini Squat,20,92,6
+58,Meniscus Repair,44,Seated Knee Extension,23,137,15
+39,Patellar Surgery,148,Straight Leg Raise,40,102,15
+73,Meniscus Repair,144,Heel Slides,41,120,14
+26,Meniscus Repair,42,Straight Leg Raise,45,117,14
+56,Meniscus Repair,178,Straight Leg Raise,39,149,19
+36,ACL Reconstruction,104,Heel Slides,50,98,13
+55,Total Knee Replacement,127,Mini Squat,54,138,12
+27,Patellar Surgery,73,Seated Knee Extension,28,128,15
+74,Total Knee Replacement,28,Straight Leg Raise,10,86,8
+28,Patellar Surgery,36,Heel Slides,45,115,8
+68,Total Knee Replacement,25,Mini Squat,10,60,10
+38,Meniscus Repair,30,Straight Leg Raise,35,115,10
+22,Patellar Surgery,78,Heel Slides,21,140,13
+59,Patellar Surgery,112,Straight Leg Raise,25,121,13
+64,Total Knee Replacement,72,Straight Leg Raise,20,101,14
+34,Total Knee Replacement,55,Heel Slides,43,112,15
+65,Patellar Surgery,54,Seated Knee Extension,38,100,10
+20,Total Knee Replacement,35,Heel Slides,48,94,13
+24,Patellar Surgery,57,Mini Squat,46,133,9
+42,Patellar Surgery,149,Heel Slides,30,145,18
+52,Meniscus Repair,116,Heel Slides,41,132,12
+66,Meniscus Repair,140,Straight Leg Raise,37,110,19
+55,Patellar Surgery,128,Mini Squat,54,140,19
+60,Patellar Surgery,20,Mini Squat,40,98,9
+23,Total Knee Replacement,37,Heel Slides,47,107,12
+52,Meniscus Repair,70,Seated Knee Extension,30,107,10
+64,Total Knee Replacement,163,Seated Knee Extension,50,104,19
+24,Meniscus Repair,152,Seated Knee Extension,39,103,17
+47,Patellar Surgery,66,Mini Squat,37,135,10
+51,Total Knee Replacement,127,Heel Slides,41,105,16
+61,Meniscus Repair,158,Mini Squat,25,102,17
+57,Total Knee Replacement,160,Seated Knee Extension,45,105,12
+47,ACL Reconstruction,23,Straight Leg Raise,28,100,8
+53,Patellar Surgery,104,Heel Slides,46,97,14
+64,Patellar Surgery,155,Mini Squat,49,109,14
+35,Patellar Surgery,122,Heel Slides,40,146,14
+75,ACL Reconstruction,25,Seated Knee Extension,11,105,10
+55,ACL Reconstruction,170,Heel Slides,36,147,14
+35,Total Knee Replacement,151,Heel Slides,26,146,15
+50,ACL Reconstruction,53,Mini Squat,26,112,10
+58,Total Knee Replacement,115,Seated Knee Extension,21,122,19
+21,Patellar Surgery,83,Heel Slides,44,134,12
+64,Total Knee Replacement,17,Mini Squat,17,84,10
+70,ACL Reconstruction,93,Seated Knee Extension,45,126,16
+24,Meniscus Repair,63,Seated Knee Extension,36,120,9
+24,Meniscus Repair,57,Heel Slides,35,105,10
+52,Patellar Surgery,80,Mini Squat,34,122,12
+57,Meniscus Repair,112,Straight Leg Raise,26,135,13
+37,Patellar Surgery,90,Heel Slides,42,108,17
+63,Total Knee Replacement,178,Mini Squat,49,122,15
+40,Patellar Surgery,94,Heel Slides,28,102,18
+59,Total Knee Replacement,117,Seated Knee Extension,40,116,18
+32,Meniscus Repair,125,Heel Slides,52,115,13
+23,ACL Reconstruction,178,Straight Leg Raise,29,144,20
+25,ACL Reconstruction,57,Straight Leg Raise,39,99,13
+47,Total Knee Replacement,136,Straight Leg Raise,28,103,12
+73,Total Knee Replacement,111,Mini Squat,41,85,16
+60,Patellar Surgery,126,Straight Leg Raise,38,140,17
+66,Total Knee Replacement,38,Straight Leg Raise,29,96,9
+26,ACL Reconstruction,78,Heel Slides,42,105,15
+63,ACL Reconstruction,10,Heel Slides,10,75,9
+36,Meniscus Repair,88,Seated Knee Extension,28,139,13
+63,Patellar Surgery,67,Straight Leg Raise,37,83,10
+36,Meniscus Repair,72,Straight Leg Raise,29,101,10
+27,ACL Reconstruction,36,Seated Knee Extension,44,122,8
+28,Meniscus Repair,120,Mini Squat,48,111,12
+30,Total Knee Replacement,17,Mini Squat,24,86,8
+31,Meniscus Repair,55,Mini Squat,43,114,9
+51,Total Knee Replacement,150,Heel Slides,43,123,13
+38,Meniscus Repair,32,Seated Knee Extension,40,103,15
+25,ACL Reconstruction,83,Straight Leg Raise,28,90,8
+62,Meniscus Repair,128,Mini Squat,43,104,15
+37,Meniscus Repair,41,Seated Knee Extension,39,112,14
+32,Meniscus Repair,95,Seated Knee Extension,44,125,16
+50,ACL Reconstruction,116,Straight Leg Raise,35,111,18
+71,Meniscus Repair,153,Seated Knee Extension,38,108,12
+18,ACL Reconstruction,150,Heel Slides,27,108,19
+47,Patellar Surgery,23,Heel Slides,27,103,8
+26,Patellar Surgery,93,Straight Leg Raise,46,105,20
+39,Meniscus Repair,104,Straight Leg Raise,20,136,19
+70,ACL Reconstruction,176,Seated Knee Extension,43,119,14
+73,Total Knee Replacement,74,Seated Knee Extension,17,117,8
+72,ACL Reconstruction,107,Straight Leg Raise,40,91,20
+53,Patellar Surgery,11,Mini Squat,35,103,6
+60,Patellar Surgery,108,Seated Knee Extension,39,133,13
+21,Total Knee Replacement,104,Mini Squat,33,96,14
+71,Patellar Surgery,160,Straight Leg Raise,44,121,18
+63,Patellar Surgery,166,Seated Knee Extension,44,96,16
+65,ACL Reconstruction,71,Straight Leg Raise,42,120,9
+43,ACL Reconstruction,72,Straight Leg Raise,45,97,14
+64,Meniscus Repair,68,Mini Squat,38,113,8
+58,Patellar Surgery,11,Mini Squat,35,76,9

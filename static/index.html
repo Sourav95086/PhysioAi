@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Physiotherapist</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f4f7fb;color:#222;scroll-behavior:smooth;}
+
+header{
+background:#0a2540;color:white;padding:20px 80px;
+display:flex;justify-content:space-between;align-items:center;
+position:sticky;top:0;z-index:1000;
+}
+
+header nav a{color:white;margin-left:25px;text-decoration:none;}
+header nav a.active{border-bottom:2px solid #00c6ff;}
+
+.hero{
+display:flex;justify-content:space-between;align-items:center;
+padding:80px;background:linear-gradient(to bottom,#DADADA,#87CEEB);
+}
+.hero img{width:400px;}
+
+.stats{
+background:white;padding:50px;display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+text-align:center;
+}
+
+.features{padding:80px;text-align:center;}
+
+.card-container{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;padding:25px;border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+.card:hover{transform:translateY(-6px);}
+
+.cta{background:#0a2540;color:white;padding:70px;text-align:center;}
+
+#registerBtn{
+padding:12px 25px;background:linear-gradient(135deg,#4facfe,#00f2fe);
+border:none;border-radius:12px;font-weight:bold;cursor:pointer;
+}
+
+#startBtn{
+padding:12px 25px;background:linear-gradient(135deg,#4facfe,#00f2fe);
+border:none;border-radius:12px;font-weight:bold;cursor:pointer;
+}
+#chatbtn{
+padding:12px 25px;background:linear-gradient(135deg,#4facfe,#00f2fe);
+border:none;border-radius:12px;font-weight:bold;cursor:pointer;
+}
+
+.popup{
+position:fixed;top:0;left:0;width:100%;height:100%;
+background:rgba(0,0,0,0.6);
+display:none;justify-content:center;align-items:center;
+}
+
+.popup-box{
+background:white;padding:30px;width:320px;
+border-radius:10px;text-align:center;
+}
+
+.popup-box input,
+.popup-box select{
+width:100%;padding:8px;margin:8px 0;
+}
+
+.popup-box button{
+padding:8px 15px;border:none;background:#0a2540;
+color:white;cursor:pointer;margin-top:8px;
+}
+
+footer{
+background:#061826;color:white;text-align:center;padding:15px;
+}
+
+@media(max-width:900px){
+.hero{flex-direction:column;text-align:center;}
+header{padding:20px 30px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>PhysioAI</h2>
+<nav>
+<a href="#home" class="nav-link active">Home</a>
+<a href="#features" class="nav-link">Features</a>
+<a href="#stats" class="nav-link">Stats</a>
+<a href="#contact" class="nav-link">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<h1>Your Personal AI Physiotherapist</h1>
+<p>Recover faster with AI-powered posture correction.</p>
+<br>
+<button id="startBtn">Get Started</button>
+<a href="physio_chat_ui.html" ><button id="chatbtn" >Chat With AI</button></a>
+</div>
+<img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png">
+</section>
+
+<section class="stats" id="stats">
+<div><h3 class="counter" data-target="12000">0</h3><p>Users</p></div>
+<div><h3 class="counter" data-target="45000">0</h3><p>Sessions</p></div>
+<div><h3 class="counter" data-target="98">0</h3><p>Accuracy %</p></div>
+</section>
+
+<section class="features" id="features">
+<h2>Why Choose Us?</h2>
+<div class="card-container">
+<div class="card">📷 Real-Time Analysis</div>
+<div class="card">🎯 Accurate Feedback</div>
+<div class="card">🏠 Home Friendly</div>
+<div class="card">📊 Progress Tracking</div>
+<div class="card">🤖 AI Coach</div>
+<div class="card">🔒 Secure Data</div>
+</div>
+</section>
+
+<section class="cta" id="contact">
+<h2>Start Your Journey</h2>
+<p>Join thousands today.</p>
+<br>
+<button id="registerBtn">Start Exercise</button>
+</section>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+<div class="popup-box">
+
+<div id="step1">
+<h3>Enter Details</h3>
+<input type="text" id="name" placeholder="Name">
+<input type="number" id="age" placeholder="Enter your age">
+<button id="nextBtn">Next</button>
+<br><br>
+<button onclick="closePopup()">Close</button>
+</div>
+
+<div id="step2" style="display:none;">
+<h3>Enter Details</h3>
+
+<input type="number" id="days" placeholder="No. of days after surgery">
+
+<select id="surgery">
+<option value="">-- Select Surgery --</option>
+<option>ACL Reconstruction</option>
+<option>Meniscus Repair</option>
+<option>Total Knee Replacement</option>
+<option>Arthroscopic Knee Surgery</option>
+</select>
+
+<select id="exercise">
+  <option value="">-- Select Exercise --</option>
+  <option value="mini_squat">Mini Squats</option>
+  <option value="leg_raise">Straight Leg Raise</option>
+  <option value="heel_slides">Heel Slides</option>
+  <option value="hamstring_curls">Hamstring Curls</option>
+</select>
+
+
+<button id="submitBtn">Start</button>
+
+<br><br>
+<button onclick="backStep()">Back</button>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 AI Physiotherapist | Designed by Vikash</p>
+</footer>
+
+<script>
+
+/* Element References */
+
+const popup = document.getElementById("popup");
+const startBtn = document.getElementById("startBtn");
+const registerBtn = document.getElementById("registerBtn");
+const nextBtn = document.getElementById("nextBtn");
+const submitBtn = document.getElementById("submitBtn");
+
+const step1 = document.getElementById("step1");
+const step2 = document.getElementById("step2");
+
+/* Popup */
+
+startBtn.onclick = () => popup.style.display="flex";
+registerBtn.onclick = () => popup.style.display="flex";
+
+function closePopup(){
+popup.style.display="none";
+resetForm();
+}
+
+/* Steps */
+
+nextBtn.onclick = ()=>{
+
+const name=document.getElementById("name").value;
+const age=document.getElementById("age").value;
+
+if(name===""||age===""){
+alert("Please fill all fields!");
+return;
+}
+
+step1.style.display="none";
+step2.style.display="block";
+};
+
+function backStep(){
+step2.style.display="none";
+step1.style.display="block";
+}
+
+/* Submit */
+
+submitBtn.onclick = ()=>{
+
+const surgery=document.getElementById("surgery").value;
+const exercise=document.getElementById("exercise").value;
+const days=document.getElementById("days").value;
+
+if(!surgery||!exercise||!days){
+alert("Please complete all rehab details!");
+return;
+}
+
+/* Save exercise */
+localStorage.setItem("selected_exercise",exercise);
+
+alert(
+`🎉 Registration Successful!\n\n`+
+`Surgery: ${surgery}\n`+
+`Exercise: ${exercise}\n`+
+`Days After Surgery: ${days}`
+);
+
+closePopup();
+
+startExercise();
+};
+
+/* Backend Call */
+
+function startExercise(){
+
+const exercise=localStorage.getItem("selected_exercise");
+
+if(!exercise){
+alert("Please select an exercise first.");
+return;
+}
+
+fetch(
+  `http://127.0.0.1:8000/start-exercise/${encodeURIComponent(exercise)}`
+)
+.then(res=>res.json())
+.then(data=>alert(data.status))
+.catch(()=>alert("Backend not running."));
+}
+
+/* Reset */
+
+function resetForm(){
+step2.style.display="none";
+step1.style.display="block";
+document.querySelectorAll("input").forEach(i=>i.value="");
+document.querySelectorAll("select").forEach(s=>s.selectedIndex=0);
+}
+
+/* Counter */
+
+document.querySelectorAll(".counter").forEach(counter=>{
+const update=()=>{
+const target=+counter.dataset.target;
+const current=+counter.innerText;
+const inc=target/200;
+
+if(current<target){
+counter.innerText=Math.ceil(current+inc);
+setTimeout(update,10);
+}else{
+counter.innerText=target;
+}
+};
+update();
+});
+
+/* Navbar Active */
+
+const sections=document.querySelectorAll("section");
+const navLinks=document.querySelectorAll(".nav-link");
+
+window.addEventListener("scroll",()=>{
+let current="";
+sections.forEach(sec=>{
+if(scrollY>=sec.offsetTop-150){
+current=sec.id;
+}
+});
+navLinks.forEach(link=>{
+link.classList.remove("active");
+if(link.getAttribute("href").includes(current)){
+link.classList.add("active");
+}
+});
+});
+
+</script>
+
+</body>
+</html>
+
